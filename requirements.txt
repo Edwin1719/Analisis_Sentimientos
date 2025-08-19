@@ -1,0 +1,39 @@
+# === DEPENDENCIAS PRINCIPALES ===
+# Framework web
+streamlit==1.32.0
+
+# Procesamiento de datos
+pandas==2.2.3
+numpy>=1.21.0
+
+# === ANÁLISIS DE SENTIMIENTOS ===
+# Método VADER - Rápido para redes sociales
+vaderSentiment>=3.3.2
+
+# Método TextBlob - Multilingüe básico
+textblob>=0.17.1
+
+# Métodos Transformer (BERT/BETO) - Alta precisión
+transformers==4.45.1
+torch==2.4.1
+tokenizers>=0.13.0
+
+# === VISUALIZACIÓN ===
+# Gráficos interactivos
+plotly>=5.0.0
+
+# === EXPORTACIÓN ===
+# Soporte para Excel
+openpyxl==3.1.5
+
+# === INTERFAZ ===
+# Iconos de redes sociales
+st_social_media_links==0.1.3
+
+# === DEPENDENCIAS ORIGINALES (OPCIONALES) ===
+# Solo si quieres mantener compatibilidad con versión anterior
+openai==0.28
+python-dotenv
+
+# === UTILIDADES ADICIONALES ===
+scikit-learn>=1.1.0

@@ -1,0 +1,501 @@
+Indice,Comentario,Idioma,sentimiento
+1,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+2,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+3,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+4,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+5,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+6,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+7,El servicio fue regular y la comida correcta.,es,Neutro
+8,Los platos estaban mal preparados y la presentación era mediocre.,es,Negativo
+9,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+10,"El restaurante es bonito, pero la comida no fue nada especial.",es,No claro
+11,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+12,El servicio fue muy lento y la comida llegó fría.,es,No claro
+13,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+14,"La paella estaba buena, pero he probado mejores.",es,Neutro
+15,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+16,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+17,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+18,El precio es muy alto para la calidad que ofrecen.,es,No claro
+19,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+20,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+21,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+22,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+23,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+24,La Paella tiene la mejor comida española que he probado.,es,Positivo
+25,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+26,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+27,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+28,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+29,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+30,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+31,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+32,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+33,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+34,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+35,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+36,La comida estaba salada y el personal no fue amable.,es,No claro
+37,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+38,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+39,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+40,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+41,"La paella estaba buena, pero he probado mejores.",es,Neutro
+42,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+43,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+44,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+45,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+46,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+47,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+48,"La atención al cliente fue excelente, el ambiente es acogedor.",es,Positivo
+49,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+50,El servicio fue regular y la comida correcta.,es,No claro
+51,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+52,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+53,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+54,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+55,"La paella estaba buena, pero he probado mejores.",es,No claro
+56,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+57,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+58,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+59,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+60,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+61,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+62,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,Positivo
+63,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+64,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+65,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+66,La comida estaba salada y el personal no fue amable.,es,No claro
+67,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+68,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+69,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+70,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+71,El precio es muy alto para la calidad que ofrecen.,es,No claro
+72,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+73,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+74,El servicio fue regular y la comida correcta.,es,Neutro
+75,La comida estaba salada y el personal no fue amable.,es,No claro
+76,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+77,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+78,El servicio fue muy lento y la comida llegó fría.,es,No claro
+79,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+80,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+81,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+82,El servicio fue muy lento y la comida llegó fría.,es,No claro
+83,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+84,El servicio fue muy lento y la comida llegó fría.,es,No claro
+85,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+86,"La paella estaba buena, pero he probado mejores.",es,Neutro
+87,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+88,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+89,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+90,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+91,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+92,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+93,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+94,"La paella estaba buena, pero he probado mejores.",es,No claro
+95,La comida estaba salada y el personal no fue amable.,es,No claro
+96,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+97,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+98,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+99,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+100,"Nada extraordinario, la comida y el servicio son aceptables.",es,No claro
+101,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+102,La comida estaba salada y el personal no fue amable.,es,No claro
+103,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+104,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+105,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+106,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+107,La Paella tiene la mejor comida española que he probado.,es,Positivo
+108,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+109,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+110,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+111,El servicio fue muy lento y la comida llegó fría.,es,No claro
+112,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+113,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+114,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+115,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+116,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+117,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+118,"Una mala experiencia en general, la comida fue decepcionante.",es,Negativo
+119,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+120,La comida estaba salada y el personal no fue amable.,es,No claro
+121,La Paella tiene la mejor comida española que he probado.,es,Positivo
+122,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+123,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+124,La comida estaba salada y el personal no fue amable.,es,No claro
+125,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+126,La comida estaba salada y el personal no fue amable.,es,No claro
+127,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+128,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+129,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+130,La comida estaba salada y el personal no fue amable.,es,No claro
+131,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+132,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+133,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+134,El precio es muy alto para la calidad que ofrecen.,es,No claro
+135,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+136,La Paella tiene la mejor comida española que he probado.,es,No claro
+137,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+138,El precio es muy alto para la calidad que ofrecen.,es,No claro
+139,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+140,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+141,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+142,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+143,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+144,El servicio fue regular y la comida correcta.,es,No claro
+145,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+146,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+147,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+148,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+149,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+150,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+151,El precio es muy alto para la calidad que ofrecen.,es,No claro
+152,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+153,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+154,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+155,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+156,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+157,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+158,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+159,La comida estaba salada y el personal no fue amable.,es,No claro
+160,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+161,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+162,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+163,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+164,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+165,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+166,El servicio fue muy lento y la comida llegó fría.,es,No claro
+167,La comida estaba salada y el personal no fue amable.,es,No claro
+168,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+169,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+170,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+171,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+172,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+173,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+174,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+175,Los platos estaban mal preparados y la presentación era mediocre.,es,Negativo
+176,El servicio fue muy lento y la comida llegó fría.,es,No claro
+177,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+178,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+179,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+180,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+181,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+182,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+183,"Una mala experiencia en general, la comida fue decepcionante.",es,Negativo
+184,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+185,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+186,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+187,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+188,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+189,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+190,La Paella tiene la mejor comida española que he probado.,es,Positivo
+191,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+192,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+193,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+194,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+195,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+196,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+197,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+198,El precio es muy alto para la calidad que ofrecen.,es,No claro
+199,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+200,La comida estaba salada y el personal no fue amable.,es,No claro
+201,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+202,El precio es muy alto para la calidad que ofrecen.,es,No claro
+203,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+204,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+205,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+206,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+207,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+208,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+209,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+210,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+211,La Paella tiene la mejor comida española que he probado.,es,Positivo
+212,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+213,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+214,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+215,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+216,El precio es muy alto para la calidad que ofrecen.,es,No claro
+217,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+218,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+219,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+220,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+221,El servicio fue muy lento y la comida llegó fría.,es,No claro
+222,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+223,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+224,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+225,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+226,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+227,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,Positivo
+228,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+229,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+230,La comida estaba salada y el personal no fue amable.,es,No claro
+231,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+232,La Paella tiene la mejor comida española que he probado.,es,Positivo
+233,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+234,El servicio fue muy lento y la comida llegó fría.,es,No claro
+235,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+236,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+237,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+238,El precio es muy alto para la calidad que ofrecen.,es,No claro
+239,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+240,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+241,"La paella estaba buena, pero he probado mejores.",es,Neutro
+242,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+243,La comida estaba salada y el personal no fue amable.,es,No claro
+244,El servicio fue muy lento y la comida llegó fría.,es,No claro
+245,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+246,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+247,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,Positivo
+248,El servicio fue regular y la comida correcta.,es,Neutro
+249,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+250,El servicio fue muy lento y la comida llegó fría.,es,No claro
+251,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+252,La comida estaba salada y el personal no fue amable.,es,No claro
+253,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+254,La comida estaba salada y el personal no fue amable.,es,No claro
+255,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+256,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+257,El precio es muy alto para la calidad que ofrecen.,es,No claro
+258,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+259,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+260,La comida estaba salada y el personal no fue amable.,es,Negativo
+261,El precio es muy alto para la calidad que ofrecen.,es,No claro
+262,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+263,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+264,El precio es muy alto para la calidad que ofrecen.,es,No claro
+265,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+266,El precio es muy alto para la calidad que ofrecen.,es,No claro
+267,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+268,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+269,El servicio fue muy lento y la comida llegó fría.,es,No claro
+270,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+271,El servicio fue regular y la comida correcta.,es,Neutro
+272,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+273,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+274,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+275,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+276,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+277,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+278,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+279,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,Negativo
+280,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+281,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+282,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+283,La comida estaba salada y el personal no fue amable.,es,No claro
+284,El servicio fue regular y la comida correcta.,es,No claro
+285,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+286,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+287,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+288,"Una experiencia promedio, no destacable pero tampoco mala.",es,No claro
+289,El precio es muy alto para la calidad que ofrecen.,es,No claro
+290,Los platos estaban mal preparados y la presentación era mediocre.,es,Negativo
+291,El precio es muy alto para la calidad que ofrecen.,es,No claro
+292,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+293,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+294,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+295,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+296,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+297,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+298,El precio es muy alto para la calidad que ofrecen.,es,Negativo
+299,La Paella tiene la mejor comida española que he probado.,es,No claro
+300,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+301,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+302,"La paella estaba buena, pero he probado mejores.",es,Neutro
+303,El servicio fue regular y la comida correcta.,es,No claro
+304,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+305,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+306,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+307,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+308,Los platos estaban mal preparados y la presentación era mediocre.,es,Negativo
+309,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+310,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+311,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+312,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+313,La Paella tiene la mejor comida española que he probado.,es,Positivo
+314,"La paella estaba buena, pero he probado mejores.",es,No claro
+315,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+316,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+317,La Paella tiene la mejor comida española que he probado.,es,No claro
+318,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+319,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+320,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,Positivo
+321,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+322,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+323,El lugar es agradable pero la comida no me sorprendió.,es,Neutro
+324,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+325,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+326,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+327,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+328,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+329,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+330,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,Positivo
+331,"La paella estaba buena, pero he probado mejores.",es,Neutro
+332,"La paella estaba buena, pero he probado mejores.",es,Neutro
+333,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+334,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+335,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+336,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+337,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+338,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+339,La comida estaba salada y el personal no fue amable.,es,No claro
+340,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+341,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+342,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+343,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+344,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+345,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+346,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+347,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+348,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+349,El servicio fue muy lento y la comida llegó fría.,es,No claro
+350,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+351,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+352,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+353,El precio es muy alto para la calidad que ofrecen.,es,No claro
+354,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+355,El servicio fue regular y la comida correcta.,es,Neutro
+356,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+357,Los platos estaban mal preparados y la presentación era mediocre.,es,Negativo
+358,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+359,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+360,El servicio fue muy lento y la comida llegó fría.,es,No claro
+361,La Paella tiene la mejor comida española que he probado.,es,Positivo
+362,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+363,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+364,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+365,La Paella tiene la mejor comida española que he probado.,es,Positivo
+366,La comida estaba salada y el personal no fue amable.,es,No claro
+367,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+368,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+369,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+370,"La paella estaba buena, pero he probado mejores.",es,Neutro
+371,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+372,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+373,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+374,"La paella estaba buena, pero he probado mejores.",es,Neutro
+375,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+376,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+377,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+378,El servicio fue regular y la comida correcta.,es,Neutro
+379,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+380,"La atención al cliente fue excelente, el ambiente es acogedor.",es,Positivo
+381,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+382,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+383,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+384,El precio es muy alto para la calidad que ofrecen.,es,No claro
+385,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+386,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+387,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+388,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+389,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+390,"La atención al cliente fue deficiente, no lo recomiendo.",es,No claro
+391,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,Positivo
+392,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+393,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+394,El servicio fue regular y la comida correcta.,es,No claro
+395,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+396,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+397,"El restaurante es bonito, pero la comida no fue nada especial.",es,Neutro
+398,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+399,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+400,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+401,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+402,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+403,"La atención al cliente fue deficiente, no lo recomiendo.",es,Negativo
+404,El servicio fue muy lento y la comida llegó fría.,es,No claro
+405,El servicio fue regular y la comida correcta.,es,Neutro
+406,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+407,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+408,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+409,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+410,El precio es muy alto para la calidad que ofrecen.,es,No claro
+411,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+412,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+413,El servicio fue regular y la comida correcta.,es,No claro
+414,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+415,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,No claro
+416,El precio es muy alto para la calidad que ofrecen.,es,No claro
+417,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+418,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+419,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+420,"La paella estaba buena, pero he probado mejores.",es,Neutro
+421,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+422,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+423,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+424,"La comida estuvo bien, aunque esperaba algo mejor.",es,No claro
+425,La comida estaba salada y el personal no fue amable.,es,No claro
+426,"La paella estaba buena, pero he probado mejores.",es,Neutro
+427,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+428,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,Positivo
+429,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+430,"El servicio fue aceptable, pero podría mejorar en rapidez.",es,Neutro
+431,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+432,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+433,El servicio fue muy lento y la comida llegó fría.,es,No claro
+434,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+435,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+436,La comida estaba salada y el personal no fue amable.,es,No claro
+437,El precio es muy alto para la calidad que ofrecen.,es,No claro
+438,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+439,La comida estaba bien pero el precio es un poco elevado.,es,Neutro
+440,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+441,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,Positivo
+442,La comida estaba salada y el personal no fue amable.,es,No claro
+443,"La paella estaba buena, pero he probado mejores.",es,Neutro
+444,El servicio fue muy lento y la comida llegó fría.,es,No claro
+445,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+446,El servicio fue regular y la comida correcta.,es,No claro
+447,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,Positivo
+448,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+449,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+450,"Una experiencia promedio, no destacable pero tampoco mala.",es,Neutro
+451,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+452,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+453,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+454,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+455,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,Positivo
+456,"Comí la mejor tortilla española de mi vida, excelente experiencia.",es,Positivo
+457,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+458,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+459,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+460,"El restaurante está bien para una comida rápida, nada del otro mundo.",es,Neutro
+461,"La paella estaba buena, pero he probado mejores.",es,Neutro
+462,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+463,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+464,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+465,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+466,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+467,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+468,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,No claro
+469,La mejor experiencia gastronómica en comida española que he tenido.,es,No claro
+470,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+471,El servicio fue muy lento y la comida llegó fría.,es,No claro
+472,La sangría estaba deliciosa y la paella estaba en su punto perfecto.,es,No claro
+473,"Un restaurante fantástico, todo estuvo delicioso y el personal muy amable.",es,No claro
+474,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+475,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+476,La comida en La Paella no estuvo a la altura de mis expectativas.,es,No claro
+477,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+478,"Tuve que esperar mucho tiempo para que me atendieran, no volveré.",es,No claro
+479,"La comida estuvo bien, aunque esperaba algo mejor.",es,Neutro
+480,Los sabores de los platos son auténticos y el servicio es muy rápido.,es,Positivo
+481,"El servicio en La Paella es impecable, volveré sin duda.",es,No claro
+482,"La paella estaba buena, pero he probado mejores.",es,Neutro
+483,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+484,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro
+485,"La comida estuvo deliciosa, especialmente la paella de mariscos.",es,No claro
+486,"No me gustó el sabor de la paella, le faltaba sabor.",es,No claro
+487,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+488,"Nada extraordinario, la comida y el servicio son aceptables.",es,Neutro
+489,"Una mala experiencia en general, la comida fue decepcionante.",es,No claro
+490,La comida estaba bien pero el precio es un poco elevado.,es,No claro
+491,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+492,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+493,La mejor experiencia gastronómica en comida española que he tenido.,es,Positivo
+494,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+495,Los platos estaban mal preparados y la presentación era mediocre.,es,No claro
+496,"La atención al cliente fue excelente, el ambiente es acogedor.",es,Positivo
+497,"La atención al cliente fue excelente, el ambiente es acogedor.",es,No claro
+498,El restaurante estaba lleno y no pudimos recibir un buen servicio.,es,No claro
+499,El lugar es agradable pero la comida no me sorprendió.,es,No claro
+500,"Recomiendo este lugar, la comida es muy sabrosa y el personal muy atento.",es,No claro

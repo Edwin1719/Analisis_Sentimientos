@@ -1,0 +1,60 @@
+version: '3.8'
+
+services:
+  sentiment-analyzer:
+    build: .
+    container_name: sentiment-analyzer-app
+    ports:
+      - "8501:8501"
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - TRANSFORMERS_CACHE=/app/models_cache
+      - TORCH_HOME=/app/torch_cache
+    volumes:
+      # Persistir cache de modelos
+      - ./models_cache:/app/models_cache
+      - ./torch_cache:/app/torch_cache
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+      # Datos de entrada (opcional)
+      - ./data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # Servicio para desarrollo con hot reload
+  sentiment-analyzer-dev:
+    build: .
+    container_name: sentiment-analyzer-dev
+    ports:
+      - "8502:8501"
+    environment:
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - DEBUG_MODE=true
+    volumes:
+      - .:/app
+      - ./models_cache:/app/models_cache
+      - ./torch_cache:/app/torch_cache
+    command: streamlit run App_Mejorado.py --server.port=8501 --server.address=0.0.0.0 --server.fileWatcherType=poll
+    profiles:
+      - dev
+
+networks:
+  default:
+    driver: bridge
+
+volumes:
+  models_cache:
+    driver: local
+  torch_cache:
+    driver: local
+  exports:
+    driver: local
+  logs:
+    driver: local
